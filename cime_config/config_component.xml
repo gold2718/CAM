@@ -8,7 +8,7 @@
       CAM
     ===============
    -->
-    <desc atm="CAM70[%LT][%MT][%1PCT][%4xCO2][%2xCO2][%0p5xCO2][%abrupt127k][%WA][%WX][%CSO][%CT1S][%CT4S][%CT0MA][%CT1MA][%CT4MA][%NORESM][%TROPMAM4][%CAMoslo][%GHGCAMoslo][%histGHG][%histNAT][%histAEROXID]"                                                                                                                                                                                             >CAM cam7 physics:</desc>
+    <desc atm="CAM70[%LT][%MT][%1PCT][%4xCO2][%2xCO2][%0p5xCO2][%abrupt127k][%WA][%WX][%CSO][%CT1S][%CT4S][%CT0MA][%CT1MA][%CT4MA][%NORESM][%TROPMAM4][%CAMoslo][%GHGCAMoslo][%histGHG][%histNAT][%histAEROXID][%1PCTBGC][%1PCTRAD][%F10ESM][%F10CDR]"                                                                                                                                              >CAM cam7 physics:</desc>
     <desc atm="CAM60[%1PCT][%4xCO2][%CARMATS][%CARMAWM][%CT1S][%CT2S][%CFIRE][%CVBSX][%NUDG][%PORT][%RCO2][%SCAM][%SDYN][%WCCM][%WCMD][%WCSC][%WCTS][%WXIE][%WXIED][%HEMCO][%GEOSCHEM][%SCAMARM95][%SCAMARM97][%SCAMATEX][%SCAMBOMEX][%SCAMCGILSS11][%SCAMCGILSS12][%SCAMCGILSS6][%SCAMDYCOMSRF01][%SCAMDYCOMSRF02][%SCAMGATE3][%SCAMMPACE][%SCAMRICO][%SCAMSPARTICUS][%SCAMTOGA2][%SCAMTWP06][%SCAMCAMFRC]" >CAM cam6 physics:</desc>
     <desc atm="CAM50[%CT1S][%CLB][%PORT][%RCO2][%MAM7][%SCAM][%SDYN][%WCSC][%WCTS][%SCAMARM95][%SCAMARM97][%SCAMATEX][%SCAMBOMEX][%SCAMCGILSS11][%SCAMCGILSS12][%SCAMCGILSS6][%SCAMDYCOMSRF01][%SCAMDYCOMSRF02][%SCAMGATE3][%SCAMMPACE][%SCAMRICO][%SCAMSPARTICUS][%SCAMTOGA2][%SCAMTWP06][%SCAMCAMFRC]"                                                                                                     >CAM cam5 physics:</desc>
     <desc atm="CAM40[%PORT][%RCO2][%SCAM][%SDYN][%TMOZ][%WX][%WXIE][%WXIED][%WCCM][%WCMD][%SCAMARM95][%SCAMARM97][%SCAMATEX][%SCAMBOMEX][%SCAMCGILSS11][%SCAMCGILSS12][%SCAMCGILSS6][%SCAMDYCOMSRF01][%SCAMDYCOMSRF02][%SCAMGATE3][%SCAMMPACE][%SCAMRICO][%SCAMSPARTICUS][%SCAMTOGA2][%SCAMTWP06][%SCAMCAMFRC]"                                                                                              >CAM cam4 physics:</desc>
@@ -29,15 +29,18 @@
      CAM and WACCM Options
     ===============
    -->
-    <desc option="4xCO2"        >abrupt quadrupling of CO2 with other forcings maintained at 1850 piControl levels (CMIP7 DECK abrupt-4xCO2 experiment) :</desc>
-    <desc option="2xCO2"        >abrupt doubling of CO2 with other forcings maintained at 1850 piControl levels (CMIP7 FAST-TRACK abrupt-2xCO2 experiment) :</desc>
-    <desc option="0p5xCO2"      >abrupt halving of CO2 with other forcings maintained at 1850 piControl levels (CMIP7 FAST-TRACK abrupt-0p5xCO2 experiment) :</desc>
-    <desc option="abrupt127k"   >abrupt increase of GHG with other forcings maintained at 1850 piControl levels (CMIP7 PMIP abrupt-127k experiment) :</desc>
-    <desc option="1PCT"         >ramped CO2 increasing by 1% per year with other forcings maintained at 1850 piControl levels (CMIP7 DECK 1pctCO2 experiment) :</desc>
-    <desc option="histGHG"      >GHGs follow historical evolution with other forcings maintained at 1850 piControl levels (CMIP7 FAST-TRACK hist-GHG experiment) :</desc>
-    <desc option="histNAT"      >volcanic and solar forcing follow historical evolution with other forcings maintained at 1850 piControl levels (CMIP7 FAST-TRACK hist-nat experiment) :</desc>
-    <desc option="histAEROXID"  >aerosol emissions and oxidant concentrations follow historical evolution with other forcings maintained at 1850 piControl levels (CMIP7 FAST-TRACK hist-aer experiment) :</desc>
-
+    <desc option="4xCO2"       >abrupt quadrupling of CO2 with other forcings maintained at 1850 piControl levels (CMIP7 DECK abrupt-4xCO2 experiment) :</desc>
+    <desc option="2xCO2"       >abrupt doubling of CO2 with other forcings maintained at 1850 piControl levels (CMIP7 FAST-TRACK abrupt-2xCO2 experiment) :</desc>
+    <desc option="0p5xCO2"     >abrupt halving of CO2 with other forcings maintained at 1850 piControl levels (CMIP7 FAST-TRACK abrupt-0p5xCO2 experiment) :</desc>
+    <desc option="abrupt127k"  >abrupt increase of GHG with other forcings maintained at 1850 piControl levels (CMIP7 PMIP abrupt-127k experiment) :</desc>
+    <desc option="1PCT"        >ramped CO2 increasing by 1% per year with other forcings maintained at 1850 piControl levels (CMIP7 DECK 1pctCO2 experiment) :</desc>
+    <desc option="histGHG"     >GHGs follow historical evolution with other forcings maintained at 1850 piControl levels (CMIP7 FAST-TRACK hist-GHG experiment) :</desc>
+    <desc option="histNAT"     >volcanic and solar forcing follow historical evolution with other forcings maintained at 1850 piControl levels (CMIP7 FAST-TRACK hist-nat experiment) :</desc>
+    <desc option="histAEROXID" >aerosol emissions and oxidant concentrations follow historical evolution with other forcings maintained at 1850 piControl levels (CMIP7 FAST-TRACK hist-aer experiment) :</desc>
+    <desc option="1PCTBGC"     >Biogeochemically coupled 1%/yr CO2 (C4MIP 1pctCO2-bgc experiment) :</desc>
+    <desc option="1PCTRAD"     >Radiatively coupled 1%/yr CO2 (C4MIP 1pctCO2-rad experiment) :</desc>
+    <desc option="F10ESM"      >10 PgC/yr constant CO2 emissions (C4MIP esm-flat10 experiment) :</desc>
+    <desc option="F10CDR"      >10 PgC/yr CO2 removal after esm-flat10 (C4MIP esm-flat10-cdr experiment) :</desc>
   <!--
     ===============
      SINGLE COLUMN CAM
@@ -374,6 +377,10 @@
       <value compset="^1850_CAM70%LT%NORESM%GHGCAMoslo%histGHG"     >histghg_camnor_lt_ghgosloaero</value>
       <value compset="^1850_CAM70%LT%NORESM%GHGCAMoslo%histNAT"     >histnat_camnor_lt_ghgosloaero</value>
       <value compset="^1850_CAM70%LT%NORESM%GHGCAMoslo%histAEROXID" >histaeroxid_camnor_lt_ghgosloaero</value>
+      <value compset="^1850_CAM70%LT%NORESM%GHGCAMoslo%1PCTBGC"     >OnePctCO2Bgc_camnor_lt_ghgosloaero</value>
+      <value compset="^1850_CAM70%LT%NORESM%GHGCAMoslo%1PCTRAD"     >OnePctCO2Rad_camnor_lt_ghgosloaero</value>
+      <value compset="^1850_CAM70%LT%NORESM%GHGCAMoslo%F10ESM"      >f10esm_camnor_lt_ghgosloaero</value>
+      <value compset="^1850_CAM70%LT%NORESM%GHGCAMoslo%F10CDR"      >f10cdr_camnor_lt_ghgosloaero</value>
       <value compset="^SCEN7H_CAM70%LT%NORESM%GHGCAMoslo"           >scen7h_camnor_lt_ghgosloaero</value>
       <value compset="^SCEN7HL_CAM70%LT%NORESM%GHGCAMoslo"          >scen7hl_camnor_lt_ghgosloaero</value>
       <value compset="^SCEN7M_CAM70%LT%NORESM%GHGCAMoslo"           >scen7m_camnor_lt_ghgosloaero</value>
