@@ -9,7 +9,7 @@
 <!-- LBC Files : -->
 <flbc_file>atm/waccm/lb/cmip7_ghg_version20260727/ghg_cmip7_CMIP_CR-CMIP-1-0-0_1850_monthly_gnz_0p5degLat_version20260727.nc</flbc_file>
 <flbc_cycle_yr>1850</flbc_cycle_yr>
-<flbc_type>'CYCLICAL'</flbc_type>
+<flbc_type>CYCLICAL</flbc_type>
 <flbc_list>'CO2','CH4','N2O','CFC11','CFC12','CFC11eq'</flbc_list>
 
 <!-- Low top upper boundary conditions disabled by default in NorESM3-->
@@ -102,10 +102,10 @@
 <!-- Turn off CO2 aircraft forcing for esm-flat10-cdr experiment -->
 <co2_readflux_aircraft>.false.</co2_readflux_aircraft>
 <co2_readflux_fuel>.true.</co2_readflux_fuel>
-<co2flux_fuel_datafile>'atm/cam/ggas/emissions-cmip7_CO2_anthro_surface_CMIP_flat10-cdr_010001-050012_0.5x0.5_c20261104.nc'</co2flux_fuel_datafile>
-<co2flux_fuel_meshfile>'share/meshes/0.5x0.5_ESMFmesh_c20260714.nc'</co2flux_fuel_meshfile>
-<co2flux_fuel_taxmode>'extend'</co2flux_fuel_taxmode>
-<co2flux_fuel_tintalgo>'nearest'</co2flux_fuel_tintalgo>
+<co2flux_fuel_datafile>atm/cam/ggas/emissions-cmip7_CO2_anthro_surface_CMIP_flat10-cdr_010001-050012_0.5x0.5_c20261104.nc</co2flux_fuel_datafile>
+<co2flux_fuel_meshfile>share/meshes/0.5x0.5_ESMFmesh_c20260714.nc</co2flux_fuel_meshfile>
+<co2flux_fuel_taxmode>extend</co2flux_fuel_taxmode>
+<co2flux_fuel_tintalgo>nearest</co2flux_fuel_tintalgo>
 <co2flux_fuel_year_align>101</co2flux_fuel_year_align>
 <co2flux_fuel_year_first>101</co2flux_fuel_year_first>
 <co2flux_fuel_year_last>500</co2flux_fuel_year_last>
