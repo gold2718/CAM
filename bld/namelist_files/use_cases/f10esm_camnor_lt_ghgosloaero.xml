@@ -100,6 +100,8 @@
 <prescribed_volcaero_type>CYCLICAL</prescribed_volcaero_type>
 
 <!-- Turn off CO2 aircraft emissions for esm-flat10 experiment -->
+<co2_readflux_aircraft>.false.</co2_readflux_aircraft>
+
 <co2_readflux_fuel>.true.</co2_readflux_fuel>
 <co2flux_fuel_datafile>atm/cam/ggas/emissions-cmip7_CO2_anthro_surface_CMIP_flat10_000101-030012_0.5x0.5_c20261026.nc</co2flux_fuel_datafile>
 <co2flux_fuel_meshfile>share/meshes/0.5x0.5_ESMFmesh_c20260714.nc</co2flux_fuel_meshfile>

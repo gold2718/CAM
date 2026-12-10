@@ -711,11 +711,18 @@ if (!($simple_phys or $aqua_mode)) {
   }
 }
 
-# Setup default co2 surface source stream only if not simple_phys or aqua_mode and
-# the chemistry cannot produce the nitrogen depostion fluxes
+# Setup default co2 surface source stream only if not simple_phys or aqua_mode
 if (!($simple_phys or $aqua_mode)) {
     add_default($nl, 'co2_surface_source');
     if ($nl->get_value('co2_surface_source') =~ /$TRUE/io) {
+        if (defined $nl->get_value('stream_co2_surface_source_mapalgo') and
+            !defined $nl->get_value('stream_co2_surface_source_mesh_filename')) {
+            my $mapalgo = $nl->get_value('stream_co2_surface_source_mapalgo');
+            $mapalgo =~ s/^['"]+|['"]+$//g;
+            if ($mapalgo eq 'nearest_lat') {
+                $nl->set_variable_value('co2_surface_source_stream_nl', 'stream_co2_surface_source_mesh_filename', "'none'"); 
+            }
+    }
         if ( !(defined $nl->get_value('stream_co2_surface_source_mesh_filename') and
 	       defined $nl->get_value('stream_co2_surface_source_data_filename') and
                defined $nl->get_value('stream_co2_surface_source_data_varname') and
@@ -742,7 +749,7 @@ if (!($simple_phys or $aqua_mode)) {
 	$mapalgo =~ s/^['"]+|['"]+$//g;
 	$mesh    =~ s/^['"]+|['"]+$//g;
 	if (($mapalgo eq 'nearest_lat') and ($mesh ne 'none')) {
-	    die "$ProgName - ERROR: stream_co2_surface_source_mesh_filename must be set to 'none' " .
+	    die "$ProgName - ERROR: stream_co2_surface_source_mesh_filename must be set to 'none' (not '$mesh') " .
 		"when stream_co2_surface_source_mapalgo is 'nearest_lat'\n";
 	}
 	if (($mapalgo ne 'nearest_lat') and ($mesh eq 'none')) {

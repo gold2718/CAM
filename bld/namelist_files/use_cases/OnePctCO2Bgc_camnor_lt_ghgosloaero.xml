@@ -107,7 +107,6 @@
 <co2_surface_source>.true.</co2_surface_source>
 <stream_co2_surface_source_mapalgo>nearest_lat</stream_co2_surface_source_mapalgo>
 <stream_co2_surface_source_lat_dimname>lat</stream_co2_surface_source_lat_dimname>
-<stream_co2_surface_source_mesh_filename>none</stream_co2_surface_source_mesh_filename>
 <stream_co2_surface_source_data_filename>atm/waccm/lb/cmip7_ghg_version20260727/ghg_cmip7_CMIP-1pctco2_CR-CMIP-1-0-0_0000-0166_monthly_gnz_0p5degLat_version20260727.nc</stream_co2_surface_source_data_filename>
 <stream_co2_surface_source_data_varname>CO2_LBC</stream_co2_surface_source_data_varname>
 <stream_co2_surface_source_taxmode>extend</stream_co2_surface_source_taxmode>
