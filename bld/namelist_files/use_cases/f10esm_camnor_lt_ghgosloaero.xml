@@ -100,15 +100,14 @@
 <prescribed_volcaero_type>CYCLICAL</prescribed_volcaero_type>
 
 <!-- Turn off CO2 aircraft emissions for esm-flat10 experiment -->
-<co2_readflux_aircraft>.false.</co2_readflux_aircraft>
- co2_readflux_fuel              = .true.
- co2flux_fuel_datafile          = '/cluster/work/projects/nn9560k/inputdata/atm/cam/ggas/emissions-cmip7_CO2_anthro_surface_CMIP_flat10_000101-030012_0.5x0.5_c20261026.nc'
- co2flux_fuel_meshfile          = '/cluster/work/projects/nn9560k/inputdata/share/meshes/0.5x0.5_ESMFmesh_c20260714.nc'
- co2flux_fuel_taxmode           = 'extend'
- co2flux_fuel_tintalgo          = 'nearest'
- co2flux_fuel_year_align        = 1
- co2flux_fuel_year_first        = 1
- co2flux_fuel_year_last         = 300
+<co2_readflux_fuel>.true.</co2_readflux_fuel>
+<co2flux_fuel_datafile>'atm/cam/ggas/emissions-cmip7_CO2_anthro_surface_CMIP_flat10_000101-030012_0.5x0.5_c20261026.nc'</co2flux_fuel_datafile>
+<co2flux_fuel_meshfile>'share/meshes/0.5x0.5_ESMFmesh_c20260714.nc'</co2flux_fuel_meshfile>
+<co2flux_fuel_taxmode>'extend'</co2flux_fuel_taxmode>
+<co2flux_fuel_tintalgo>'nearest'</co2flux_fuel_tintalgo>
+<co2flux_fuel_year_align>1</co2flux_fuel_year_align>
+<co2flux_fuel_year_first>1</co2flux_fuel_year_first>
+<co2flux_fuel_year_last>300</co2flux_fuel_year_last>
 
 <!-- Nitrogen deposition -->
 <stream_ndep_data_filename>atm/ndep/cmip7/ndep_input4MIPs_surfaceFluxes_CMIP_FZJ-CMIP-nitrogen-2-0_gn_185001-185012-clim_cdf5_c20260409.nc</stream_ndep_data_filename>

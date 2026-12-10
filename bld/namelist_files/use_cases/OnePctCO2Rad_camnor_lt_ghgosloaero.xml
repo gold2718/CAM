@@ -103,16 +103,16 @@
 <co2_readflux_aircraft>.false.</co2_readflux_aircraft>
 
 <!-- Separate CO2 source to send to surface -->
-co2_surface_source = .true.
-stream_co2_surface_source_mapalgo = 'nearest_lat'
-stream_co2_surface_source_lat_dimname = 'lat'
-stream_co2_surface_source_mesh_filename = 'none'
-stream_co2_surface_source_data_filename = '/cluster/work/projects/nn9560k/inputdata/atm/waccm/lb/cmip7_ghg_version20260727/ghg_cmip7_CMIP_CR-CMIP-1-0-0_1850_monthly_gnz_0p5degLat_version20260727.nc'
-stream_co2_surface_source_data_varname = 'CO2_LBC'
-stream_co2_surface_source_taxmode = 'cycle'
-stream_co2_surface_source_year_first = 1850
-stream_co2_surface_source_year_last = 1850
-stream_co2_surface_source_year_align = 1
+<co2_surface_source>.true.</co2_surface_source>
+<stream_co2_surface_source_mapalgo>'nearest_lat'</stream_co2_surface_source_mapalgo>
+<stream_co2_surface_source_lat_dimname>'lat'</stream_co2_surface_source_lat_dimname>
+<stream_co2_surface_source_mesh_filename>'none'</stream_co2_surface_source_mesh_filename>
+<stream_co2_surface_source_data_filename>'atm/waccm/lb/cmip7_ghg_version20260727/ghg_cmip7_CMIP_CR-CMIP-1-0-0_1850_monthly_gnz_0p5degLat_version20260727.nc'</stream_co2_surface_source_data_filename>
+<stream_co2_surface_source_data_varname>'CO2_LBC'</stream_co2_surface_source_data_varname>
+<stream_co2_surface_source_taxmode>'cycle'</stream_co2_surface_source_taxmode>
+<stream_co2_surface_source_year_first>1850</stream_co2_surface_source_year_first>
+<stream_co2_surface_source_year_last>1850</stream_co2_surface_source_year_last>
+<stream_co2_surface_source_year_align>1</stream_co2_surface_source_year_align>
 
 <!-- Nitrogen deposition -->
 <stream_ndep_data_filename>atm/ndep/cmip7/ndep_input4MIPs_surfaceFluxes_CMIP_FZJ-CMIP-nitrogen-2-0_gn_185001-185012-clim_cdf5_c20260409.nc</stream_ndep_data_filename>
